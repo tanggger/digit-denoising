@@ -1,0 +1,17 @@
+# Core deep-learning framework.
+# Install the CPU or CUDA build appropriate for your machine from:
+# https://pytorch.org/get-started/locally/
+torch
+torchvision
+
+# Numerical computing and dataset/metric processing.
+numpy
+scipy
+scikit-image
+pandas
+
+# Progress display and visualization.
+tqdm
+matplotlib
+Pillow
+IPython
